@@ -38,7 +38,7 @@ export function Hero() {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-xl sm:text-2xl text-slate-900 max-w-3xl mx-auto font-medium"
           >
-            Jasa Pembasmi Hama dan Serangga Mitra SPPG MBG
+            Jasa Pembasmi Hama dan Serangga
           </motion.p>
 
           <motion.div
